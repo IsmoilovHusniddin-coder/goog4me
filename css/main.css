@@ -1,0 +1,85 @@
+/* jost-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/jost-v19-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* jost-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/jost-v19-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* jost-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/jost-v19-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+  margin: 0;
+  font-family: "Jost";
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.containers {
+  max-width: 1740px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero-section {
+  background-image: url(../images/hero-section-bot.png),
+    url(../images/hero-section-bg.png);
+  background-repeat: no-repeat;
+  background-size: contain, cover;
+  background-position: center bottom, center;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    background-image: url(../images/hero-section-bot.png),
+      url(../images/hero-section-bg-mobile.jpg);
+  }
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  position: absolute;
+  display: none;
+  right: 0;
+  top: 34px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.scroll-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scroll-none::-webkit-scrollbar {
+  display: none;
+}
+
+.real-section {
+  background-image: url(../images/real-section-bg-2.png),
+    url(../images/hero-section-bot.png), url(../images/real-section-bg-1.png);
+  background-repeat: no-repeat;
+  background-size: contain, contain, cover;
+  background-position: center top, center bottom, center;
+}
